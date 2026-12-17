@@ -1,10 +1,10 @@
-# WIPnewPTbio
+# Ponytown int bio!!!
 
 
 
 Heya!!! I don't like doing introductions sooo right to it
 
-I go by Sapphire but friends called me Saph! I'm not in a lot of fandoms, mostly jst Poppy Playtime and Murder Drones. If we're in the same fandoms, pleaseplease int!!! I love meeting people with the same interests as me! C+H is always welcome (jst read the iwc list). Whispering is more likely to get ya a responce especually if I have status set to 🌙 (I'm offtab alot) though on pretty consistently during my daytime.
+I go by Sapphire but friends called me Saph! I'm not in a lot of fandoms, mostly jst Poppy Playtime and Murder Drones. If we're in the same fandoms, pleaseplease int!!! I love meeting people with the same interests as me! C+H is always welcome (jst read the iwc list). Whispering is more likely to get ya a responce especually if I have status set to 🌙 (I'm offtab alot) though on pretty consistently during my daytime. I'm kind of socially awkward, I do my best though. I can also be very energtic sometimes :>
 
 
 
